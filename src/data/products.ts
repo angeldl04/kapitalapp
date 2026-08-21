@@ -1,8 +1,8 @@
 import type { Product } from '../types'
-import arrowmax1107017_1 from '../img/dunlap1.png'
-import arrowmax1107017_2 from '../img/dunlap2.png'
-import arrowmax1107017_3 from '../img/dunlap3.png'
-import arrowmax1107017_4 from '../img/dunlap4.png'
+import arrowmax1107017_1 from './img/dunlap1.png'
+import arrowmax1107017_2 from './img/dunlap2.png'
+import arrowmax1107017_3 from './img/dunlap3.png'
+import arrowmax1107017_4 from './img/dunlap4.png'
 
 export const products: Product[] = [
   {
