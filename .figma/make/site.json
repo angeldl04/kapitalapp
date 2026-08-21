@@ -1,0 +1,10 @@
+{
+  "description": "Provides clear, step-by-step instructions to help users complete tasks efficiently and accurately, enhancing productivity and understanding.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
