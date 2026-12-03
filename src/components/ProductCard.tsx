@@ -1,13 +1,24 @@
 import { ArrowRight } from 'lucide-react'
 import TirePlaceholder from './TirePlaceholder'
+import { getGroupMinPrice, getProductVariants } from '../data/productGroups'
 import type { Product, NavigateFn } from '../types'
 
 interface ProductCardProps {
   product: Product
+  matchingVariants?: Product[]
   navigate: NavigateFn
 }
 
-export default function ProductCard({ product, navigate }: ProductCardProps) {
+export default function ProductCard({ product, matchingVariants, navigate }: ProductCardProps) {
+  const variants = matchingVariants ?? [product]
+  const allVariants = matchingVariants ? getProductVariants(product) : variants
+  const sizes = [...new Set(variants.map((variant) => variant.medida))]
+  const totalMeasures = new Set(allVariants.map((variant) => variant.medida)).size
+  const price = getGroupMinPrice(variants)
+  const vehicleTypes = [...new Set(variants.flatMap((variant) => variant.tipoVehiculo))]
+  const uses = [...new Set(variants.flatMap((variant) => variant.uso))]
+  const displayImage = product.imagen || variants.find((variant) => variant.imagen)?.imagen
+
   return (
     <div
       onClick={() => navigate('product', { product })}
@@ -15,10 +26,10 @@ export default function ProductCard({ product, navigate }: ProductCardProps) {
     >
       {/* Imagen */}
       <div className="relative">
-        {product.imagen ? (
+        {displayImage ? (
           <img
-            src={product.imagen}
-            alt={`${product.marca} ${product.modelo}`}
+            src={displayImage}
+            alt={`${product.marca} ${product.modelo} ${product.posicion}`}
             className="w-full h-48 object-contain"
           />
         ) : (
@@ -50,10 +61,26 @@ export default function ProductCard({ product, navigate }: ProductCardProps) {
           {product.modelo}
         </h3>
 
-        {/* Medida */}
-        <p className="text-zinc-400 text-xs font-mono mb-2">
-          {product.medida}
-        </p>
+        {/* Medidas disponibles para esta posición */}
+        <div className="mb-3" data-measure-count={totalMeasures}>
+          <p className="text-zinc-300 text-xs font-semibold mb-1.5">
+            {sizes.length < totalMeasures
+              ? `${sizes.length} de ${totalMeasures} medidas`
+              : `${totalMeasures} ${totalMeasures === 1 ? 'medida disponible' : 'medidas disponibles'}`}
+          </p>
+          <div className="flex flex-wrap gap-1">
+            {sizes.slice(0, 3).map((size) => (
+              <span key={size} className="px-1.5 py-1 bg-zinc-900 border border-border rounded text-[10px] font-mono text-zinc-400">
+                {size}
+              </span>
+            ))}
+            {sizes.length > 3 && (
+              <span className="px-1.5 py-1 text-[10px] font-semibold text-accent">
+                +{sizes.length - 3} más
+              </span>
+            )}
+          </div>
+        </div>
 
         {/* Posición */}
         <div className="flex items-center gap-2 mb-2">
@@ -68,7 +95,7 @@ export default function ProductCard({ product, navigate }: ProductCardProps) {
 
         {/* Tipo de vehículo */}
         <div className="flex flex-wrap gap-1 mb-2">
-          {product.tipoVehiculo.map((tipo) => (
+          {vehicleTypes.map((tipo) => (
             <span
               key={tipo}
               className="px-2 py-1 rounded bg-zinc-900 border border-border text-[9px] text-zinc-400 uppercase"
@@ -80,16 +107,19 @@ export default function ProductCard({ product, navigate }: ProductCardProps) {
 
         {/* Uso */}
         <p className="text-zinc-500 text-[10px] capitalize mb-3">
-          {product.uso.join(' · ')}
+          {uses.join(' · ')}
         </p>
 
         {/* Precio y botón */}
         <div className="flex items-end justify-between">
           <div>
-            {product.precio ? (
-              <p className="font-display text-xl font-bold text-white">
-                ${product.precio.toLocaleString('es-CO')}
-              </p>
+            {price !== null ? (
+              <div>
+                {variants.length > 1 && <p className="text-zinc-500 text-[10px] font-semibold uppercase">Desde</p>}
+                <p className="font-display text-xl font-bold text-white">
+                  ${price.toLocaleString('es-CO')}
+                </p>
+              </div>
             ) : (
               <p className="font-display text-sm text-zinc-500">
                 Consultar precio

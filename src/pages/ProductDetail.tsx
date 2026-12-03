@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { MessageCircle, Phone, ChevronLeft } from 'lucide-react'
 import TirePlaceholder from '../components/TirePlaceholder'
 import { storeConfig } from '../data/config'
+import { getProductVariants } from '../data/productGroups'
 import type { Product, NavigateFn } from '../types'
 
 interface ProductDetailProps {
@@ -11,12 +12,20 @@ interface ProductDetailProps {
 }
 
 export default function ProductDetail({
-  product,
+  product: initialProduct,
   navigate,
   onBack,
 }: ProductDetailProps) {
   const [tab, setTab] = useState<'specs' | 'desc'>('specs')
   const [selectedImage, setSelectedImage] = useState(0)
+  const [selectedProductId, setSelectedProductId] = useState(initialProduct.id)
+  const variants = getProductVariants(initialProduct)
+  const product = variants.find((variant) => variant.id === selectedProductId) ?? initialProduct
+
+  const selectMeasure = (variant: Product) => {
+    setSelectedProductId(variant.id)
+    setSelectedImage(0)
+  }
 
   const whatsappMsg = encodeURIComponent(
     `Hola, estoy interesado en la llanta ${product.marca} ${product.modelo} ${product.medida} ${product.posicion}. Quisiera conocer precio y disponibilidad.`
@@ -88,13 +97,13 @@ export default function ProductDetail({
           {product.imagenes.length > 0 && product.imagenes[selectedImage] ? (
             <img
               src={product.imagenes[selectedImage]}
-              alt={`${product.marca} ${product.modelo}`}
+              alt={`${product.marca} ${product.modelo} ${product.posicion}`}
               className="w-full h-full object-contain"
             />
           ) : product.imagen ? (
             <img
               src={product.imagen}
-              alt={`${product.marca} ${product.modelo}`}
+              alt={`${product.marca} ${product.modelo} ${product.posicion}`}
               className="w-full h-full object-contain"
             />
           ) : (
@@ -174,8 +183,42 @@ export default function ProductDetail({
 
         </div>
 
+        {/* Medidas disponibles: se mantienen las referencias originales */}
+        <section className="mb-5" aria-label="Medidas disponibles">
+          <div className="flex items-center justify-between gap-2 mb-2">
+            <h2 className="font-display text-sm font-bold tracking-widest text-zinc-300 uppercase">
+              Medidas disponibles
+            </h2>
+            <span className="text-zinc-500 text-xs">
+              {variants.length} {variants.length === 1 ? 'medida' : 'medidas'}
+            </span>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {variants.map((variant) => (
+              <button
+                key={variant.id}
+                type="button"
+                aria-pressed={product.id === variant.id}
+                onClick={() => selectMeasure(variant)}
+                className={`px-3 py-2 rounded-lg border font-mono text-sm transition-colors ${
+                  product.id === variant.id
+                    ? 'border-accent bg-accent/10 text-white'
+                    : 'border-border text-zinc-400 hover:border-border2 hover:text-white'
+                }`}
+              >
+                {variant.medida}
+              </button>
+            ))}
+          </div>
+          {variants.length > 1 && (
+            <p className="text-zinc-500 text-xs mt-2">
+              Selecciona una medida para ver su precio, imagen y especificaciones.
+            </p>
+          )}
+        </section>
+
         {/* Price */}
-        {product.precio ? (
+        {product.precio !== null ? (
           <div className="flex items-baseline gap-3 mb-6">
             <span className="font-display text-3xl font-black text-white">
               ${product.precio.toLocaleString('es-CO')}

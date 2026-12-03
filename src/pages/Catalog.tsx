@@ -1,6 +1,7 @@
 import { useState, useMemo } from 'react'
 import { Search, SlidersHorizontal, X, ChevronDown } from 'lucide-react'
 import { products } from '../data/products'
+import { compareProductGroups, getGroupMinPrice, getProductGroupKey, groupProducts } from '../data/productGroups'
 import { brands } from '../data/brands'
 import { storeConfig } from '../data/config'
 import ProductCard from '../components/ProductCard'
@@ -241,38 +242,6 @@ export default function Catalog({
       })
     }
 
-    /* =========================
-       ORDENAMIENTO
-    ========================= */
-
-    switch (sort) {
-      case 'precio-asc':
-        result.sort(
-          (a, b) =>
-            (a.precio ?? 0) -
-            (b.precio ?? 0)
-        )
-        break
-
-      case 'precio-desc':
-        result.sort(
-          (a, b) =>
-            (b.precio ?? 0) -
-            (a.precio ?? 0)
-        )
-        break
-
-      case 'marca':
-        result.sort((a, b) =>
-          a.marca.localeCompare(b.marca)
-        )
-        break
-
-      case 'nuevo':
-        result.sort((a, b) => b.id - a.id)
-        break
-    }
-
     return result
   }, [
     query,
@@ -283,8 +252,29 @@ export default function Catalog({
     selectedPerfil,
     selectedRin,
     sizeSearched,
-    sort,
   ])
+
+  // Agrupa después de filtrar: cada tarjeta representa un modelo y una posición,
+  // pero conserva las variantes que coinciden con la búsqueda.
+  const grouped = useMemo(() => {
+    return groupProducts(filtered).sort((a, b) => {
+      if (sort === 'precio-asc' || sort === 'precio-desc') {
+        const priceA = getGroupMinPrice(a)
+        const priceB = getGroupMinPrice(b)
+        if (priceA === null && priceB !== null) return 1
+        if (priceB === null && priceA !== null) return -1
+        if (priceA !== null && priceB !== null && priceA !== priceB) {
+          return sort === 'precio-asc' ? priceA - priceB : priceB - priceA
+        }
+      }
+      if (sort === 'nuevo') {
+        const latestA = Math.max(...a.map((product) => product.id))
+        const latestB = Math.max(...b.map((product) => product.id))
+        if (latestA !== latestB) return latestB - latestA
+      }
+      return compareProductGroups(a, b)
+    })
+  }, [filtered, sort])
 
   /* =========================
      LIMPIAR FILTROS
@@ -756,10 +746,13 @@ export default function Catalog({
         <p className="text-zinc-600 text-xs">
 
           <span className="text-zinc-300 font-semibold">
-            {filtered.length}
+            {grouped.length}
           </span>{' '}
 
-          llantas
+          {grouped.length === 1 ? 'referencia' : 'referencias'}
+          <span className="text-zinc-500">
+            {' · '}{filtered.length} {filtered.length === 1 ? 'medida' : 'medidas'}
+          </span>
 
           {selectedBrand && (
 
@@ -798,15 +791,16 @@ export default function Catalog({
           PRODUCTOS
       ========================= */}
 
-      {filtered.length > 0 ? (
+      {grouped.length > 0 ? (
 
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 px-4 pb-6">
 
-          {filtered.map((product) => (
+          {grouped.map((variants) => (
 
             <ProductCard
-              key={product.id}
-              product={product}
+              key={getProductGroupKey(variants[0])}
+              product={variants[0]}
+              matchingVariants={variants}
               navigate={navigate}
             />
 
