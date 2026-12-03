@@ -147,3 +147,6 @@
 
 # Small brand logos are committed directly so they work without Git LFS.
 src/assets/brand/*.webp -filter -diff -merge -text
+
+# Small optimized product photos are served directly, without Git LFS.
+src/assets/tires/*.webp -filter -diff -merge -text
