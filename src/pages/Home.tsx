@@ -139,7 +139,7 @@ export default function Home({ navigate }: HomeProps) {
       <footer className="bg-surface border-t border-border px-5 py-8 md:px-16">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           <div>
-            <img src={storeConfig.fullLogo} alt={storeConfig.name} className="h-24 w-auto max-w-full rounded-md object-contain mb-2" loading="lazy" />
+            <img src={storeConfig.footerLogo} alt={storeConfig.name} className="h-24 w-auto max-w-full rounded-md object-contain mb-2" loading="lazy" />
             <p className="text-zinc-500 text-sm">{storeConfig.tagline}</p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3">
