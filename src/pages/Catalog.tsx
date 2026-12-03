@@ -329,8 +329,12 @@ export default function Catalog({
 
         <div className="flex items-center justify-between px-4 pt-4 pb-2">
 
-          <h1 className="font-display text-xl font-black text-white tracking-widest">
-            {storeConfig.name}
+          <h1>
+            <img
+              src={storeConfig.compactLogo}
+              alt={storeConfig.name}
+              className="h-12 w-auto max-w-[150px] object-contain"
+            />
           </h1>
 
           <span className="text-zinc-600 text-[10px] font-display font-semibold tracking-widest uppercase">
@@ -841,6 +845,15 @@ export default function Catalog({
         </div>
 
       )}
+
+      <footer className="flex justify-center border-t border-border bg-surface px-4 py-6">
+        <img
+          src={storeConfig.fullLogo}
+          alt={storeConfig.name}
+          className="h-24 w-auto max-w-full rounded-md object-contain"
+          loading="lazy"
+        />
+      </footer>
 
     </div>
   )

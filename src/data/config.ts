@@ -1,5 +1,10 @@
+import compactLogo from '../assets/brand/kapital-compact.webp'
+import fullLogo from '../assets/brand/kapital-llantas.webp'
+
 export const storeConfig = {
   name: "KAPITAL LLANTAS",
+  compactLogo,
+  fullLogo,
   tagline: "Especialistas en Llantas Premium",
   whatsapp: "+57 300 000 0000",
   whatsappNumber: "573000000000",

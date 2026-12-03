@@ -17,9 +17,7 @@ export default function Home({ navigate }: HomeProps) {
     <div className="min-h-full">
       {/* Mobile Header (home-only) */}
       <div className="md:hidden absolute top-0 left-0 right-0 z-50 flex items-center justify-between px-4 py-3">
-        <span className="font-display text-lg font-bold tracking-widest text-white drop-shadow-lg">
-          {storeConfig.name}
-        </span>
+        <img src={storeConfig.compactLogo} alt={storeConfig.name} className="h-12 w-auto object-contain drop-shadow-lg" />
       </div>
 
       {/* HERO */}
@@ -141,7 +139,7 @@ export default function Home({ navigate }: HomeProps) {
       <footer className="bg-surface border-t border-border px-5 py-8 md:px-16">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           <div>
-            <h4 className="font-display text-2xl font-black text-white tracking-widest mb-1">{storeConfig.name}</h4>
+            <img src={storeConfig.fullLogo} alt={storeConfig.name} className="h-24 w-auto max-w-full rounded-md object-contain mb-2" loading="lazy" />
             <p className="text-zinc-500 text-sm">{storeConfig.tagline}</p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3">

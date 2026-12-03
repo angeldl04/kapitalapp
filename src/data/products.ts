@@ -1,13 +1,13 @@
 import type { Product } from '../types'
-import arrowmax1107017_1 from './img/dunlap1.png'
-import arrowmax1107017_2 from './img/dunlap2.png'
-import arrowmax1107017_3 from './img/dunlap3.png'
-import arrowmax1107017_4 from './img/dunlap4.png'
+import arrowmax1107017_1 from './img/dunlop1.png'
+import arrowmax1107017_2 from './img/dunlop2.png'
+import arrowmax1107017_3 from './img/dunlop3.png'
+import arrowmax1107017_4 from './img/dunlop4.png'
 
 export const products: Product[] = [
   {
     id: 1,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ARROWMAX GT601',
     imagen: arrowmax1107017_2,
     imagenes: [
@@ -25,7 +25,7 @@ export const products: Product[] = [
   },
   {
     id: 2,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'Q-LITE',
     imagen: '',
     imagenes: ['', '', ''],
@@ -38,7 +38,7 @@ export const products: Product[] = [
   },
   {
     id: 3,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ARROWMAX GT601',
     imagen: '',
     imagenes: ['', '', ''],
@@ -51,7 +51,7 @@ export const products: Product[] = [
   },
   {
     id: 4,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ARROWMAX GT601',
     imagen: '',
     imagenes: ['', '', ''],
@@ -64,7 +64,7 @@ export const products: Product[] = [
   },
   {
     id: 5,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'GEOMAX MX34',
     imagen: '',
     imagenes: ['', '', ''],
@@ -77,7 +77,7 @@ export const products: Product[] = [
   },
   {
     id: 6,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ARROWMAX GT601',
     imagen: '',
     imagenes: ['', '', ''],
@@ -90,7 +90,7 @@ export const products: Product[] = [
   },
   {
     id: 7,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ARROWMAX GT601',
     imagen: '',
     imagenes: ['', '', ''],
@@ -103,7 +103,7 @@ export const products: Product[] = [
   },
   {
     id: 8,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'TT902',
     imagen: '',
     imagenes: ['', '', ''],
@@ -116,7 +116,7 @@ export const products: Product[] = [
   },
   {
     id: 9,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'TMX',
     imagen: '',
     imagenes: ['', '', ''],
@@ -129,7 +129,7 @@ export const products: Product[] = [
   },
   {
     id: 10,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'TMX',
     imagen: '',
     imagenes: ['', '', ''],
@@ -142,7 +142,7 @@ export const products: Product[] = [
   },
   {
     id: 11,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'TMX',
     imagen: '',
     imagenes: ['', '', ''],
@@ -155,7 +155,7 @@ export const products: Product[] = [
   },
   {
     id: 12,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'TMX',
     imagen: '',
     imagenes: ['', '', ''],
@@ -168,8 +168,8 @@ export const products: Product[] = [
   },
   {
     id: 13,
-    marca: 'Dunlap',
-    modelo: 'SCOOT SMART 2',
+    marca: 'Dunlop',
+    modelo: 'SCOOTSMART 2',
     imagen: '',
     imagenes: ['', '', ''],
     medida: '130-70-12',
@@ -181,8 +181,8 @@ export const products: Product[] = [
   },
   {
     id: 14,
-    marca: 'Dunlap',
-    modelo: 'SCOOT SMART 2',
+    marca: 'Dunlop',
+    modelo: 'SCOOTSMART 2',
     imagen: '',
     imagenes: ['', '', ''],
     medida: '130-70-13',
@@ -194,8 +194,8 @@ export const products: Product[] = [
   },
   {
     id: 15,
-    marca: 'Dunlap',
-    modelo: 'SCOOT SMART 2',
+    marca: 'Dunlop',
+    modelo: 'SCOOTSMART 2',
     imagen: '',
     imagenes: ['', '', ''],
     medida: '120-70-12',
@@ -207,8 +207,8 @@ export const products: Product[] = [
   },
   {
     id: 16,
-    marca: 'Dunlap',
-    modelo: 'SCOOT SMART 2',
+    marca: 'Dunlop',
+    modelo: 'SCOOTSMART 2',
     imagen: '',
     imagenes: ['', '', ''],
     medida: '110-70-13',
@@ -220,7 +220,7 @@ export const products: Product[] = [
   },
   {
     id: 17,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ROADSPORT 2',
     imagen: '',
     imagenes: ['', '', ''],
@@ -233,7 +233,7 @@ export const products: Product[] = [
   },
   {
     id: 18,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ROADSPORT 2',
     imagen: '',
     imagenes: ['', '', ''],
@@ -246,7 +246,7 @@ export const products: Product[] = [
   },
   {
     id: 19,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ROADSPORT 2',
     imagen: '',
     imagenes: ['', '', ''],
@@ -259,7 +259,7 @@ export const products: Product[] = [
   },
   {
     id: 20,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ROADSPORT 2',
     imagen: '',
     imagenes: ['', '', ''],
@@ -272,7 +272,7 @@ export const products: Product[] = [
   },
   {
     id: 21,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ROADSPORT 2',
     imagen: '',
     imagenes: ['', '', ''],
@@ -285,8 +285,8 @@ export const products: Product[] = [
   },
   {
     id: 22,
-    marca: 'Dunlap',
-    modelo: 'ROAD SMART 4',
+    marca: 'Dunlop',
+    modelo: 'ROADSMART IV',
     imagen: '',
     imagenes: ['', '', ''],
     medida: '190-50-17',
@@ -298,8 +298,8 @@ export const products: Product[] = [
   },
   {
     id: 23,
-    marca: 'Dunlap',
-    modelo: 'ROAD SMART 4',
+    marca: 'Dunlop',
+    modelo: 'ROADSMART IV',
     imagen: '',
     imagenes: ['', '', ''],
     medida: '190-55-17',
@@ -311,8 +311,8 @@ export const products: Product[] = [
   },
   {
     id: 24,
-    marca: 'Dunlap',
-    modelo: 'ROAD SMART 4',
+    marca: 'Dunlop',
+    modelo: 'ROADSMART IV',
     imagen: '',
     imagenes: ['', '', ''],
     medida: '180-55-17',
@@ -324,8 +324,8 @@ export const products: Product[] = [
   },
   {
     id: 25,
-    marca: 'Dunlap',
-    modelo: 'ROAD SMART 4',
+    marca: 'Dunlop',
+    modelo: 'ROADSMART IV',
     imagen: '',
     imagenes: ['', '', ''],
     medida: '160-60-17',
@@ -337,8 +337,8 @@ export const products: Product[] = [
   },
   {
     id: 26,
-    marca: 'Dunlap',
-    modelo: 'ROAD SMART 4',
+    marca: 'Dunlop',
+    modelo: 'ROADSMART IV',
     imagen: '',
     imagenes: ['', '', ''],
     medida: '120-70-18',
@@ -350,8 +350,8 @@ export const products: Product[] = [
   },
   {
     id: 27,
-    marca: 'Dunlap',
-    modelo: 'ROAD SMART 4',
+    marca: 'Dunlop',
+    modelo: 'ROADSMART IV',
     imagen: '',
     imagenes: ['', '', ''],
     medida: '120-70-17',
@@ -363,7 +363,7 @@ export const products: Product[] = [
   },
   {
     id: 28,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'Q-LITE',
     imagen: '',
     imagenes: ['', '', ''],
@@ -376,7 +376,7 @@ export const products: Product[] = [
   },
   {
     id: 29,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'Q-LITE',
     imagen: '',
     imagenes: ['', '', ''],
@@ -389,7 +389,7 @@ export const products: Product[] = [
   },
   {
     id: 30,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'Q-LITE',
     imagen: '',
     imagenes: ['', '', ''],
@@ -402,7 +402,7 @@ export const products: Product[] = [
   },
   {
     id: 31,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'Q-LITE',
     imagen: '',
     imagenes: ['', '', ''],
@@ -415,7 +415,7 @@ export const products: Product[] = [
   },
   {
     id: 32,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'Q-LITE',
     imagen: '',
     imagenes: ['', '', ''],
@@ -428,7 +428,7 @@ export const products: Product[] = [
   },
   {
     id: 33,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'SPORTMAX SLICK',
     imagen: '',
     imagenes: ['', '', ''],
@@ -441,7 +441,7 @@ export const products: Product[] = [
   },
   {
     id: 34,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'SPORTMAX SLICK',
     imagen: '',
     imagenes: ['', '', ''],
@@ -454,8 +454,8 @@ export const products: Product[] = [
   },
   {
     id: 35,
-    marca: 'Dunlap',
-    modelo: 'GPR300',
+    marca: 'Dunlop',
+    modelo: 'GPR-300',
     imagen: '',
     imagenes: ['', '', ''],
     medida: '150-60-17',
@@ -467,8 +467,8 @@ export const products: Product[] = [
   },
   {
     id: 36,
-    marca: 'Dunlap',
-    modelo: 'GPR300',
+    marca: 'Dunlop',
+    modelo: 'GPR-300',
     imagen: '',
     imagenes: ['', '', ''],
     medida: '120-70-17',
@@ -480,8 +480,8 @@ export const products: Product[] = [
   },
   {
     id: 37,
-    marca: 'Dunlap',
-    modelo: 'GPR300',
+    marca: 'Dunlop',
+    modelo: 'GPR-300',
     imagen: '',
     imagenes: ['', '', ''],
     medida: '110-70-17',
@@ -493,7 +493,7 @@ export const products: Product[] = [
   },
   {
     id: 38,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'GEOMAX MX33',
     imagen: '',
     imagenes: ['', '', ''],
@@ -506,7 +506,7 @@ export const products: Product[] = [
   },
   {
     id: 39,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'GEOMAX MX33',
     imagen: '',
     imagenes: ['', '', ''],
@@ -519,7 +519,7 @@ export const products: Product[] = [
   },
   {
     id: 40,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'GEOMAX MX33',
     imagen: '',
     imagenes: ['', '', ''],
@@ -532,7 +532,7 @@ export const products: Product[] = [
   },
   {
     id: 41,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'GEOMAX MX',
     imagen: '',
     imagenes: ['', '', ''],
@@ -545,7 +545,7 @@ export const products: Product[] = [
   },
   {
     id: 42,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'GEOMAX MX',
     imagen: '',
     imagenes: ['', '', ''],
@@ -558,7 +558,7 @@ export const products: Product[] = [
   },
   {
     id: 43,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'GEOMAX MX',
     imagen: '',
     imagenes: ['', '', ''],
@@ -571,7 +571,7 @@ export const products: Product[] = [
   },
   {
     id: 44,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'GEOMAX MX',
     imagen: '',
     imagenes: ['', '', ''],
@@ -584,7 +584,7 @@ export const products: Product[] = [
   },
   {
     id: 45,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'GEOMAX MX',
     imagen: '',
     imagenes: ['', '', ''],
@@ -597,7 +597,7 @@ export const products: Product[] = [
   },
   {
     id: 46,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'GEOMAX MX',
     imagen: '',
     imagenes: ['', '', ''],
@@ -610,7 +610,7 @@ export const products: Product[] = [
   },
   {
     id: 47,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'GEOMAX EN91',
     imagen: '',
     imagenes: ['', '', ''],
@@ -623,7 +623,7 @@ export const products: Product[] = [
   },
   {
     id: 48,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'GEOMAX EN',
     imagen: '',
     imagenes: ['', '', ''],
@@ -636,7 +636,7 @@ export const products: Product[] = [
   },
   {
     id: 49,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'GEOMAX AT81',
     imagen: '',
     imagenes: ['', '', ''],
@@ -649,7 +649,7 @@ export const products: Product[] = [
   },
   {
     id: 50,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'GEOMAX AT81',
     imagen: '',
     imagenes: ['', '', ''],
@@ -662,7 +662,7 @@ export const products: Product[] = [
   },
   {
     id: 51,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'GEOMAX AT',
     imagen: '',
     imagenes: ['', '', ''],
@@ -675,7 +675,7 @@ export const products: Product[] = [
   },
   {
     id: 52,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'D604',
     imagen: '',
     imagenes: ['', '', ''],
@@ -688,7 +688,7 @@ export const products: Product[] = [
   },
   {
     id: 53,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'D604',
     imagen: '',
     imagenes: ['', '', ''],
@@ -701,7 +701,7 @@ export const products: Product[] = [
   },
   {
     id: 54,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'D604',
     imagen: '',
     imagenes: ['', '', ''],
@@ -714,7 +714,7 @@ export const products: Product[] = [
   },
   {
     id: 55,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'D604',
     imagen: '',
     imagenes: ['', '', ''],
@@ -727,7 +727,7 @@ export const products: Product[] = [
   },
   {
     id: 56,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'D604',
     imagen: '',
     imagenes: ['', '', ''],
@@ -740,7 +740,7 @@ export const products: Product[] = [
   },
   {
     id: 57,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'D604',
     imagen: '',
     imagenes: ['', '', ''],
@@ -753,7 +753,7 @@ export const products: Product[] = [
   },
   {
     id: 58,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'D604',
     imagen: '',
     imagenes: ['', '', ''],
@@ -766,7 +766,7 @@ export const products: Product[] = [
   },
   {
     id: 59,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'D404',
     imagen: '',
     imagenes: ['', '', ''],
@@ -779,7 +779,7 @@ export const products: Product[] = [
   },
   {
     id: 60,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'D307',
     imagen: '',
     imagenes: ['', '', ''],
@@ -792,7 +792,7 @@ export const products: Product[] = [
   },
   {
     id: 61,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'D307',
     imagen: '',
     imagenes: ['', '', ''],
@@ -805,7 +805,7 @@ export const products: Product[] = [
   },
   {
     id: 62,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ARROWMAX GT601',
     imagen: '',
     imagenes: ['', '', ''],
@@ -818,7 +818,7 @@ export const products: Product[] = [
   },
   {
     id: 63,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ARROWMAX GT601',
     imagen: '',
     imagenes: ['', '', ''],
@@ -831,7 +831,7 @@ export const products: Product[] = [
   },
   {
     id: 64,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ARROWMAX GT601',
     imagen: '',
     imagenes: ['', '', ''],
@@ -844,7 +844,7 @@ export const products: Product[] = [
   },
   {
     id: 65,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ARROWMAX GT601',
     imagen: '',
     imagenes: ['', '', ''],
@@ -857,7 +857,7 @@ export const products: Product[] = [
   },
   {
     id: 66,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ARROWMAX GT601',
     imagen: '',
     imagenes: ['', '', ''],
@@ -870,7 +870,7 @@ export const products: Product[] = [
   },
   {
     id: 67,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ARROWMAX GT601',
     imagen: '',
     imagenes: ['', '', ''],
@@ -883,7 +883,7 @@ export const products: Product[] = [
   },
   {
     id: 68,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ARROWMAX GT601',
     imagen: '',
     imagenes: ['', '', ''],
@@ -896,7 +896,7 @@ export const products: Product[] = [
   },
   {
     id: 69,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ARROWMAX GT601',
     imagen: '',
     imagenes: ['', '', ''],
@@ -909,7 +909,7 @@ export const products: Product[] = [
   },
   {
     id: 70,
-    marca: 'Dunlap',
+    marca: 'Dunlop',
     modelo: 'ARROWMAX GT601',
     imagen: '',
     imagenes: ['', '', ''],

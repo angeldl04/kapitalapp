@@ -2,8 +2,8 @@ import type { Brand } from '../types'
 
 export const brands: Brand[] = [
   {
-    id: 'dunlap',
-    nombre: 'Dunlap',
+    id: 'dunlop',
+    nombre: 'Dunlop',
     pais: 'Irlanda',
     descripcion: 'Líder mundial en tecnología de neumáticos. Reconocidos por su durabilidad, agarre y eficiencia.',
   },

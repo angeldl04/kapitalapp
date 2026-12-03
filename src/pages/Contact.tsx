@@ -1,4 +1,4 @@
-import { MessageCircle, Phone, MapPin, Clock, ExternalLink } from 'lucide-react'
+import { MessageCircle, Phone, MapPin, Clock, ExternalLink, Camera } from 'lucide-react'
 import { storeConfig } from '../data/config'
 
 export default function Contact() {
@@ -8,11 +8,11 @@ export default function Contact() {
     <div className="min-h-full px-4 py-6 pb-10">
       {/* Store identity */}
       <div className="flex flex-col items-center text-center mb-8">
-        <div className="w-20 h-20 rounded-full bg-surface border border-border flex items-center justify-center mb-4">
-          <span className="font-display text-3xl font-black text-white tracking-tight">
-            {storeConfig.name.slice(0, 2)}
-          </span>
-        </div>
+        <img
+          src={storeConfig.fullLogo}
+          alt={storeConfig.name}
+          className="h-32 w-auto max-w-full rounded-md object-contain mb-4"
+        />
         <h1 className="font-display text-3xl font-black text-white tracking-widest uppercase mb-1">
           {storeConfig.name}
         </h1>
@@ -74,7 +74,7 @@ export default function Contact() {
 
         <div className="bg-surface border border-border rounded-xl p-4 flex items-start gap-4">
           <div className="w-10 h-10 rounded-lg bg-surface2 flex items-center justify-center flex-none">
-            <Instagram size={18} className="text-zinc-400" />
+            <Camera size={18} className="text-zinc-400" />
           </div>
           <div>
             <p className="text-[10px] font-display font-bold tracking-widest text-zinc-500 uppercase mb-1">Instagram</p>

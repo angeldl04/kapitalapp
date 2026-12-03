@@ -337,6 +337,15 @@ export default function ProductDetail({
         )}
 
       </div>
+
+      <footer className="flex justify-center border-t border-border bg-surface px-4 py-6">
+        <img
+          src={storeConfig.fullLogo}
+          alt={storeConfig.name}
+          className="h-24 w-auto max-w-full rounded-md object-contain"
+          loading="lazy"
+        />
+      </footer>
     </div>
   )
 }

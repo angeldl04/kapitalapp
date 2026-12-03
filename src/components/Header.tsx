@@ -28,7 +28,7 @@ export default function Header({ page, onBack, navigate }: HeaderProps) {
   if (page === 'home') {
     return (
       <header className="hidden md:flex flex-none h-14 bg-zinc-950/90 backdrop-blur border-b border-border items-center px-6 justify-between z-50">
-        <span className="font-display text-xl font-bold tracking-widest text-white">{storeConfig.name}</span>
+        <img src={storeConfig.compactLogo} alt={storeConfig.name} className="h-12 w-auto object-contain" />
         <nav className="flex items-center gap-1">
           {navItems.map(({ page: p, label }) => (
             <button
