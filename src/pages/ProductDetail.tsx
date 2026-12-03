@@ -212,23 +212,10 @@ export default function ProductDetail({
           </div>
           {variants.length > 1 && (
             <p className="text-zinc-500 text-xs mt-2">
-              Selecciona una medida para ver su precio, imagen y especificaciones.
+              Selecciona una medida para ver su imagen y especificaciones.
             </p>
           )}
         </section>
-
-        {/* Price */}
-        {product.precio !== null ? (
-          <div className="flex items-baseline gap-3 mb-6">
-            <span className="font-display text-3xl font-black text-white">
-              ${product.precio.toLocaleString('es-CO')}
-            </span>
-          </div>
-        ) : (
-          <p className="font-display text-xl text-zinc-500 mb-6">
-            Consultar precio
-          </p>
-        )}
 
         {/* CTA Buttons */}
         <div className="flex flex-col gap-3 mb-8">

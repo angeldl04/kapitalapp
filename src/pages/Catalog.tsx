@@ -1,7 +1,7 @@
 import { useState, useMemo } from 'react'
 import { Search, SlidersHorizontal, X, ChevronDown } from 'lucide-react'
 import { products } from '../data/products'
-import { compareProductGroups, getGroupMinPrice, getProductGroupKey, groupProducts } from '../data/productGroups'
+import { compareProductGroups, getProductGroupKey, groupProducts } from '../data/productGroups'
 import { brands } from '../data/brands'
 import { storeConfig } from '../data/config'
 import ProductCard from '../components/ProductCard'
@@ -14,7 +14,7 @@ interface CatalogProps {
   initialSize?: string
 }
 
-type SortKey = 'precio-asc' | 'precio-desc' | 'marca' | 'nuevo'
+type SortKey = 'marca' | 'nuevo'
 
 /* =========================
    OPCIONES DE USO
@@ -97,14 +97,6 @@ const rinOptions = [
 ========================= */
 
 const sortOptions: { value: SortKey; label: string }[] = [
-  {
-    value: 'precio-asc',
-    label: 'Precio: menor a mayor',
-  },
-  {
-    value: 'precio-desc',
-    label: 'Precio: mayor a menor',
-  },
   {
     value: 'marca',
     label: 'Marca (A–Z)',
@@ -258,15 +250,6 @@ export default function Catalog({
   // pero conserva las variantes que coinciden con la búsqueda.
   const grouped = useMemo(() => {
     return groupProducts(filtered).sort((a, b) => {
-      if (sort === 'precio-asc' || sort === 'precio-desc') {
-        const priceA = getGroupMinPrice(a)
-        const priceB = getGroupMinPrice(b)
-        if (priceA === null && priceB !== null) return 1
-        if (priceB === null && priceA !== null) return -1
-        if (priceA !== null && priceB !== null && priceA !== priceB) {
-          return sort === 'precio-asc' ? priceA - priceB : priceB - priceA
-        }
-      }
       if (sort === 'nuevo') {
         const latestA = Math.max(...a.map((product) => product.id))
         const latestB = Math.max(...b.map((product) => product.id))

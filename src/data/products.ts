@@ -31,7 +31,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas. Diseñado para ofrecer buen agarre, estabilidad y manejo en diferentes condiciones de conducción.',
-    precio: 230000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -44,7 +44,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo diseñado para ofrecer buen agarre y estabilidad durante la conducción urbana y deportiva.',
-    precio: 300000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -57,7 +57,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas con enfoque en agarre, estabilidad y rendimiento kilométrico.',
-    precio: 295000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -70,7 +70,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas, pensado para ofrecer una conducción estable y buen comportamiento en superficies urbanas.',
-    precio: 220000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -83,7 +83,7 @@ export const products: Product[] = [
     tipoVehiculo: ['off-road'],
     uso: ['competencia', 'off-road'],
     descripcion: 'Neumático de doble propósito orientado al uso fuera de carretera y terrenos exigentes.',
-    precio: 340000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -96,7 +96,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo diseñado para proporcionar estabilidad, agarre y buen comportamiento durante la conducción.',
-    precio: 370000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -109,7 +109,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo de alto rendimiento para motocicletas, con enfoque en estabilidad y agarre.',
-    precio: 390000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -122,7 +122,7 @@ export const products: Product[] = [
     tipoVehiculo: ['urbano'],
     uso: ['ciudad'],
     descripcion: 'Neumático para motocicleta de uso urbano, diseñado para ofrecer estabilidad y buen comportamiento en ciudad.',
-    precio: 180000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -135,7 +135,7 @@ export const products: Product[] = [
     tipoVehiculo: ['doble-proposito'],
     uso: ['aventura', 'off-road'],
     descripcion: 'Neumático de doble propósito para motocicletas que combina características para conducción en carretera y terrenos de aventura.',
-    precio: 370000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -148,7 +148,7 @@ export const products: Product[] = [
     tipoVehiculo: ['doble-proposito'],
     uso: ['aventura', 'off-road'],
     descripcion: 'Neumático de doble propósito pensado para motocicletas que circulan tanto por carretera como por terrenos mixtos.',
-    precio: 420000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -161,7 +161,7 @@ export const products: Product[] = [
     tipoVehiculo: ['doble-proposito'],
     uso: ['aventura', 'off-road'],
     descripcion: 'Neumático de doble propósito para conducción en carretera y terrenos de aventura.',
-    precio: 420000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -174,7 +174,7 @@ export const products: Product[] = [
     tipoVehiculo: ['doble-proposito'],
     uso: ['aventura', 'off-road'],
     descripcion: 'Neumático de doble propósito diseñado para ofrecer versatilidad en carretera y superficies sin pavimentar.',
-    precio: 280000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -187,7 +187,7 @@ export const products: Product[] = [
     tipoVehiculo: ['scooter'],
     uso: ['ciudad'],
     descripcion: 'Neumático para scooter diseñado para el uso urbano, con enfoque en estabilidad, comodidad y manejo diario.',
-    precio: 210000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -200,7 +200,7 @@ export const products: Product[] = [
     tipoVehiculo: ['scooter'],
     uso: ['ciudad'],
     descripcion: 'Neumático para scooter orientado al uso urbano y desplazamientos diarios.',
-    precio: 250000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -213,7 +213,7 @@ export const products: Product[] = [
     tipoVehiculo: ['scooter'],
     uso: ['ciudad'],
     descripcion: 'Neumático para scooter de uso urbano, pensado para ofrecer estabilidad y facilidad de manejo.',
-    precio: 190000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -226,7 +226,7 @@ export const products: Product[] = [
     tipoVehiculo: ['scooter'],
     uso: ['ciudad'],
     descripcion: 'Neumático para scooter destinado principalmente a desplazamientos urbanos.',
-    precio: 220000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -239,7 +239,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['deportivo', 'carretera'],
     descripcion: 'Neumático deportivo para motocicletas de alto rendimiento, pensado para ofrecer agarre, estabilidad y respuesta precisa.',
-    precio: 700000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -252,7 +252,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['deportivo', 'carretera'],
     descripcion: 'Neumático deportivo de alto rendimiento para motocicletas, diseñado para ofrecer estabilidad y agarre.',
-    precio: 980000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -265,7 +265,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['deportivo', 'carretera'],
     descripcion: 'Neumático deportivo para motocicletas de alto rendimiento, con enfoque en agarre y estabilidad.',
-    precio: 730000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -278,7 +278,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['deportivo', 'carretera'],
     descripcion: 'Neumático deportivo diseñado para proporcionar estabilidad y buen agarre durante la conducción.',
-    precio: 786000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -291,7 +291,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['deportivo', 'carretera'],
     descripcion: 'Neumático delantero deportivo para motocicletas, orientado al agarre y precisión de manejo.',
-    precio: 530000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -304,7 +304,7 @@ export const products: Product[] = [
     tipoVehiculo: ['touring'],
     uso: ['carretera', 'viaje'],
     descripcion: 'Neumático para motocicletas touring, diseñado para ofrecer estabilidad y rendimiento durante recorridos en carretera.',
-    precio: 720000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -317,7 +317,7 @@ export const products: Product[] = [
     tipoVehiculo: ['touring'],
     uso: ['carretera', 'viaje'],
     descripcion: 'Neumático touring para motocicletas, pensado para recorridos de carretera y viajes.',
-    precio: 730000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -330,7 +330,7 @@ export const products: Product[] = [
     tipoVehiculo: ['touring'],
     uso: ['carretera', 'viaje'],
     descripcion: 'Neumático touring diseñado para proporcionar estabilidad, comodidad y buen rendimiento en carretera.',
-    precio: 650000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -343,7 +343,7 @@ export const products: Product[] = [
     tipoVehiculo: ['touring'],
     uso: ['carretera', 'viaje'],
     descripcion: 'Neumático touring para motocicletas de carretera.',
-    precio: 0,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -356,7 +356,7 @@ export const products: Product[] = [
     tipoVehiculo: ['touring'],
     uso: ['carretera', 'viaje'],
     descripcion: 'Neumático touring diseñado para conducción estable y recorridos de carretera.',
-    precio: 550000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -369,7 +369,7 @@ export const products: Product[] = [
     tipoVehiculo: ['touring'],
     uso: ['carretera', 'viaje'],
     descripcion: 'Neumático touring para motocicletas de carretera, orientado a estabilidad y comodidad.',
-    precio: 500000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -382,7 +382,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas, diseñado para ofrecer buen agarre y estabilidad.',
-    precio: 400000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -395,7 +395,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas de uso urbano y deportivo.',
-    precio: 370000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -408,7 +408,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas, pensado para ofrecer estabilidad y agarre.',
-    precio: 240000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -421,7 +421,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo de motocicleta para uso urbano y conducción deportiva.',
-    precio: 230000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -434,7 +434,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo compacto para motocicletas de uso urbano y deportivo.',
-    precio: 240000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -447,7 +447,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['competencia', 'deportivo'],
     descripcion: 'Neumático deportivo orientado al alto rendimiento y conducción deportiva.',
-    precio: 460000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -460,7 +460,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['competencia', 'deportivo'],
     descripcion: 'Neumático deportivo orientado a motocicletas de alto rendimiento.',
-    precio: 330000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -473,7 +473,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas, diseñado para ofrecer buen agarre y estabilidad.',
-    precio: 420000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -486,7 +486,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas con enfoque en estabilidad, agarre y respuesta de manejo.',
-    precio: 400000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -499,7 +499,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas de uso urbano y deportivo.',
-    precio: 330000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -512,7 +512,7 @@ export const products: Product[] = [
     tipoVehiculo: ['off-road'],
     uso: ['off-road', 'competencia'],
     descripcion: 'Neumático de doble propósito orientado al uso fuera de carretera y terrenos exigentes.',
-    precio: 0,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -525,7 +525,7 @@ export const products: Product[] = [
     tipoVehiculo: ['off-road'],
     uso: ['off-road', 'competencia'],
     descripcion: 'Neumático de doble propósito para conducción fuera de carretera.',
-    precio: 180000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -538,7 +538,7 @@ export const products: Product[] = [
     tipoVehiculo: ['off-road'],
     uso: ['off-road', 'competencia'],
     descripcion: 'Neumático de doble propósito diseñado para terrenos fuera de carretera.',
-    precio: 365000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -551,7 +551,7 @@ export const products: Product[] = [
     tipoVehiculo: ['off-road'],
     uso: ['off-road', 'competencia'],
     descripcion: 'Neumático para uso fuera de carretera y terrenos de competición.',
-    precio: 105000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -564,7 +564,7 @@ export const products: Product[] = [
     tipoVehiculo: ['off-road'],
     uso: ['off-road', 'competencia'],
     descripcion: 'Neumático de doble propósito orientado a terrenos fuera de carretera.',
-    precio: 200000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -577,7 +577,7 @@ export const products: Product[] = [
     tipoVehiculo: ['off-road'],
     uso: ['off-road', 'competencia'],
     descripcion: 'Neumático para motocicletas de uso off-road y terrenos exigentes.',
-    precio: 270000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -590,7 +590,7 @@ export const products: Product[] = [
     tipoVehiculo: ['off-road'],
     uso: ['off-road', 'competencia'],
     descripcion: 'Neumático de doble propósito para terrenos fuera de carretera.',
-    precio: 215000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -603,7 +603,7 @@ export const products: Product[] = [
     tipoVehiculo: ['off-road'],
     uso: ['off-road', 'competencia'],
     descripcion: 'Neumático para uso off-road y terrenos exigentes.',
-    precio: 285000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -616,7 +616,7 @@ export const products: Product[] = [
     tipoVehiculo: ['off-road'],
     uso: ['off-road', 'competencia'],
     descripcion: 'Neumático de doble propósito para conducción fuera de carretera.',
-    precio: 315000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -629,7 +629,7 @@ export const products: Product[] = [
     tipoVehiculo: ['enduro'],
     uso: ['off-road', 'aventura'],
     descripcion: 'Neumático de doble propósito orientado a conducción enduro y terrenos fuera de carretera.',
-    precio: 380000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -642,7 +642,7 @@ export const products: Product[] = [
     tipoVehiculo: ['enduro'],
     uso: ['off-road', 'aventura'],
     descripcion: 'Neumático de doble propósito para motocicletas enduro y conducción fuera de carretera.',
-    precio: 305000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -655,7 +655,7 @@ export const products: Product[] = [
     tipoVehiculo: ['off-road'],
     uso: ['off-road', 'aventura'],
     descripcion: 'Neumático de doble propósito para motocicletas de aventura y conducción fuera de carretera.',
-    precio: 430000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -668,7 +668,7 @@ export const products: Product[] = [
     tipoVehiculo: ['off-road'],
     uso: ['off-road', 'aventura'],
     descripcion: 'Neumático de doble propósito orientado a terrenos mixtos y conducción fuera de carretera.',
-    precio: 320000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -681,7 +681,7 @@ export const products: Product[] = [
     tipoVehiculo: ['doble-proposito'],
     uso: ['aventura', 'off-road'],
     descripcion: 'Neumático de doble propósito diseñado para combinar conducción en carretera y terrenos sin pavimentar.',
-    precio: 410000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -694,7 +694,7 @@ export const products: Product[] = [
     tipoVehiculo: ['doble-proposito'],
     uso: ['ciudad', 'aventura'],
     descripcion: 'Neumático de doble propósito para motocicletas, pensado para uso en carretera y terrenos mixtos.',
-    precio: 310000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -707,7 +707,7 @@ export const products: Product[] = [
     tipoVehiculo: ['doble-proposito'],
     uso: ['ciudad', 'aventura'],
     descripcion: 'Neumático de doble propósito para conducción urbana y terrenos mixtos.',
-    precio: 320000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -720,7 +720,7 @@ export const products: Product[] = [
     tipoVehiculo: ['doble-proposito'],
     uso: ['ciudad', 'aventura'],
     descripcion: 'Neumático de doble propósito para motocicletas, adecuado para diferentes condiciones de conducción.',
-    precio: 220000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -733,7 +733,7 @@ export const products: Product[] = [
     tipoVehiculo: ['doble-proposito'],
     uso: ['ciudad', 'aventura'],
     descripcion: 'Neumático de doble propósito para carretera y terrenos mixtos.',
-    precio: 340000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -746,7 +746,7 @@ export const products: Product[] = [
     tipoVehiculo: ['doble-proposito'],
     uso: ['ciudad', 'aventura'],
     descripcion: 'Neumático de doble propósito para motocicletas de uso urbano y aventura.',
-    precio: 280000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -759,7 +759,7 @@ export const products: Product[] = [
     tipoVehiculo: ['doble-proposito'],
     uso: ['ciudad', 'aventura'],
     descripcion: 'Neumático de doble propósito para conducción en diferentes tipos de superficie.',
-    precio: 220000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -772,7 +772,7 @@ export const products: Product[] = [
     tipoVehiculo: ['doble-proposito'],
     uso: ['ciudad', 'aventura'],
     descripcion: 'Neumático de doble propósito para motocicletas de uso urbano y terrenos mixtos.',
-    precio: 230000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -785,7 +785,7 @@ export const products: Product[] = [
     tipoVehiculo: ['cruiser'],
     uso: ['ciudad', 'carretera'],
     descripcion: 'Neumático para motocicletas de carretera y estilo cruiser, diseñado para ofrecer estabilidad y comodidad.',
-    precio: 0,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -798,7 +798,7 @@ export const products: Product[] = [
     tipoVehiculo: ['scooter'],
     uso: ['ciudad'],
     descripcion: 'Neumático para scooter de uso urbano, pensado para desplazamientos diarios.',
-    precio: 155000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -811,7 +811,7 @@ export const products: Product[] = [
     tipoVehiculo: ['scooter'],
     uso: ['ciudad'],
     descripcion: 'Neumático para scooter orientado principalmente al uso urbano.',
-    precio: 190000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -824,7 +824,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas, diseñado para ofrecer estabilidad y buen agarre.',
-    precio: 200000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -837,7 +837,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas con enfoque en agarre, estabilidad y rendimiento.',
-    precio: 315000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -850,7 +850,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo diseñado para ofrecer estabilidad y buen comportamiento durante la conducción.',
-    precio: 370000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -863,7 +863,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas, pensado para proporcionar buen agarre y estabilidad.',
-    precio: 320000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -876,7 +876,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas de uso urbano y deportivo.',
-    precio: 320000,
+    precio: null,
     posicion: 'trasera',
   },
   {
@@ -889,7 +889,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas, diseñado para ofrecer estabilidad y agarre.',
-    precio: 230000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -902,7 +902,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas, pensado para ofrecer precisión de manejo y buen agarre.',
-    precio: 280000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -915,7 +915,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas de uso urbano y conducción deportiva.',
-    precio: 285000,
+    precio: null,
     posicion: 'delantera',
   },
   {
@@ -928,7 +928,7 @@ export const products: Product[] = [
     tipoVehiculo: ['deportivo'],
     uso: ['ciudad', 'deportivo'],
     descripcion: 'Neumático deportivo para motocicletas, diseñado para ofrecer estabilidad y buen agarre.',
-    precio: 276000,
+    precio: null,
     posicion: 'delantera',
   },
 ]

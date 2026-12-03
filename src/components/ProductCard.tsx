@@ -1,6 +1,6 @@
 import { ArrowRight } from 'lucide-react'
 import TirePlaceholder from './TirePlaceholder'
-import { getGroupMinPrice, getProductVariants } from '../data/productGroups'
+import { getProductVariants } from '../data/productGroups'
 import type { Product, NavigateFn } from '../types'
 
 interface ProductCardProps {
@@ -14,7 +14,6 @@ export default function ProductCard({ product, matchingVariants, navigate }: Pro
   const allVariants = matchingVariants ? getProductVariants(product) : variants
   const sizes = [...new Set(variants.map((variant) => variant.medida))]
   const totalMeasures = new Set(allVariants.map((variant) => variant.medida)).size
-  const price = getGroupMinPrice(variants)
   const vehicleTypes = [...new Set(variants.flatMap((variant) => variant.tipoVehiculo))]
   const uses = [...new Set(variants.flatMap((variant) => variant.uso))]
   const displayImage = product.imagen || variants.find((variant) => variant.imagen)?.imagen
@@ -110,23 +109,8 @@ export default function ProductCard({ product, matchingVariants, navigate }: Pro
           {uses.join(' · ')}
         </p>
 
-        {/* Precio y botón */}
-        <div className="flex items-end justify-between">
-          <div>
-            {price !== null ? (
-              <div>
-                {variants.length > 1 && <p className="text-zinc-500 text-[10px] font-semibold uppercase">Desde</p>}
-                <p className="font-display text-xl font-bold text-white">
-                  ${price.toLocaleString('es-CO')}
-                </p>
-              </div>
-            ) : (
-              <p className="font-display text-sm text-zinc-500">
-                Consultar precio
-              </p>
-            )}
-          </div>
-
+        {/* Ver ficha */}
+        <div className="flex items-center justify-end">
           <button
             className="flex items-center gap-1 text-accent text-xs font-display font-bold tracking-widest group-hover:gap-2 transition-all"
           >

@@ -32,13 +32,6 @@ export function groupProducts(items: readonly Product[]): Product[][] {
   return [...groups.values()].map(sortMeasures)
 }
 
-export function getGroupMinPrice(variants: readonly Product[]): number | null {
-  const prices = variants.flatMap((variant) =>
-    variant.precio === null ? [] : [variant.precio]
-  )
-  return prices.length ? Math.min(...prices) : null
-}
-
 const positionOrder: Record<Posicion, number> = {
   delantera: 0,
   trasera: 1,
