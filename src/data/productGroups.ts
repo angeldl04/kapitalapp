@@ -36,6 +36,8 @@ const positionOrder: Record<Posicion, number> = {
   delantera: 0,
   trasera: 1,
   ambas: 2,
+  'por-confirmar': 3,
+  'por-medida': 4,
 }
 
 export function compareProductGroups(a: Product[], b: Product[]): number {
@@ -44,4 +46,11 @@ export function compareProductGroups(a: Product[], b: Product[]): number {
     a[0].modelo.localeCompare(b[0].modelo, 'es', { numeric: true }) ||
     positionOrder[a[0].posicion] - positionOrder[b[0].posicion]
   )
+}
+
+export function positionLabel(position: Posicion): string {
+  if (position === 'por-confirmar') return 'por confirmar'
+  if (position === 'por-medida') return 'por medida'
+  if (position === 'ambas') return 'ambas'
+  return position
 }

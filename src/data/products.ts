@@ -1,4 +1,5 @@
 import type { Product } from '../types'
+import { eurogripProducts } from './eurogripProducts'
 import arrowmaxGt601Delantera from '../assets/tires/arrowmax-gt601-delantera.webp'
 import arrowmaxGt601Trasera from '../assets/tires/arrowmax-gt601-trasera.webp'
 import d307Delantera from '../assets/tires/d307-delantera.webp'
@@ -931,4 +932,5 @@ export const products: Product[] = [
     precio: null,
     posicion: 'delantera',
   },
+  ...eurogripProducts,
 ]

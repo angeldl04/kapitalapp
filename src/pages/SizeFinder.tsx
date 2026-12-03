@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Search, ArrowRight } from 'lucide-react'
 import { products } from '../data/products'
+import { matchesMeasure } from '../data/measurements'
 import ProductCard from '../components/ProductCard'
 import type { NavigateFn } from '../types'
 
@@ -21,9 +22,7 @@ export default function SizeFinder({ navigate }: SizeFinderProps) {
   const results = searched
     ? products.filter(
         (p) =>
-          (!ancho || p.ancho === Number(ancho)) &&
-          (!perfil || p.perfil === Number(perfil)) &&
-          (!rin || p.rin === Number(rin))
+          matchesMeasure(p.medida, ancho, perfil, rin)
       )
     : []
 

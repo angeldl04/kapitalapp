@@ -1,6 +1,7 @@
 import { useState, useMemo } from 'react'
 import { Search, SlidersHorizontal, X, ChevronDown } from 'lucide-react'
 import { products } from '../data/products'
+import { matchesMeasure, searchMeasure } from '../data/measurements'
 import { compareProductGroups, getProductGroupKey, groupProducts } from '../data/productGroups'
 import { brands } from '../data/brands'
 import { storeConfig } from '../data/config'
@@ -50,6 +51,10 @@ const vehiculoOptions: { value: TipoVehiculo; label: string }[] = [
 ========================= */
 
 const anchoOptions = [
+  '2.75',
+  '3.00',
+  '3.50',
+  '2.75-3.00',
   70,
   80,
   90,
@@ -164,7 +169,7 @@ export default function Catalog({
         (p) =>
           p.marca.toLowerCase().includes(q) ||
           p.modelo.toLowerCase().includes(q) ||
-          p.medida.toLowerCase().includes(q)
+          searchMeasure(p.medida, q)
       )
     }
 
@@ -199,39 +204,9 @@ export default function Catalog({
     ========================= */
 
     if (sizeSearched) {
-      result = result.filter((p) => {
-        const medida = p.medida
-          .toLowerCase()
-          .replace(/\s/g, '')
-
-        /*
-          Ejemplos:
-
-          120-70-17
-          180-55-17
-          90-90-21
-        */
-
-        const partes = medida.split('-')
-
-        if (partes.length < 3) {
-          return false
-        }
-
-        const ancho = selectedAncho
-          ? partes[0] === selectedAncho
-          : true
-
-        const perfil = selectedPerfil
-          ? partes[1] === selectedPerfil
-          : true
-
-        const rin = selectedRin
-          ? partes[2] === selectedRin
-          : true
-
-        return ancho && perfil && rin
-      })
+      result = result.filter((p) =>
+        matchesMeasure(p.medida, selectedAncho, selectedPerfil, selectedRin)
+      )
     }
 
     return result

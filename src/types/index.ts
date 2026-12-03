@@ -1,4 +1,4 @@
-export type Posicion = 'delantera' | 'trasera' | 'ambas'
+export type Posicion = 'delantera' | 'trasera' | 'ambas' | 'por-confirmar' | 'por-medida'
 export type Page =
   | 'home'
   | 'catalog'
@@ -46,6 +46,10 @@ export interface Product {
   descripcion: string
   precio: number | null
   posicion: Posicion
+  categoria?: 'camara'
+  especificacion?: string
+  proximamente?: boolean
+  nota?: string
 }
 
 export interface Brand {

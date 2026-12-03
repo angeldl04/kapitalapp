@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { MessageCircle, Phone, ChevronLeft } from 'lucide-react'
 import TirePlaceholder from '../components/TirePlaceholder'
 import { storeConfig } from '../data/config'
-import { getProductVariants } from '../data/productGroups'
+import { getProductVariants, positionLabel } from '../data/productGroups'
 import type { Product, NavigateFn } from '../types'
 
 interface ProductDetailProps {
@@ -27,8 +27,16 @@ export default function ProductDetail({
     setSelectedImage(0)
   }
 
+  const position = positionLabel(product.posicion)
+  const hasUpcoming = variants.some((variant) => variant.proximamente)
+  const inquiry = product.proximamente
+    ? (product.posicion === 'por-confirmar' ? 'Quisiera confirmar la posición y la fecha de disponibilidad.' : 'Quisiera consultar la fecha de disponibilidad.')
+    : product.posicion === 'por-confirmar'
+      ? 'Quisiera confirmar la posición, el precio y la disponibilidad.'
+      : 'Quisiera conocer precio y disponibilidad.'
+
   const whatsappMsg = encodeURIComponent(
-    `Hola, estoy interesado en la llanta ${product.marca} ${product.modelo} ${product.medida} ${product.posicion}. Quisiera conocer precio y disponibilidad.`
+    `Hola, estoy interesado en la ${product.categoria === 'camara' ? 'cámara de aire' : 'llanta'} ${product.marca} ${product.modelo} ${product.medida} (${position}). ${inquiry}`
   )
 
   const whatsappUrl = `https://wa.me/${storeConfig.whatsappNumber}?text=${whatsappMsg}`
@@ -48,16 +56,16 @@ export default function ProductDetail({
     },
     {
       label: 'Posición',
-      value: product.posicion,
+      value: position,
     },
-    {
-      label: 'Tipo de vehículo',
-      value: product.tipoVehiculo.join(', '),
-    },
-    {
-      label: 'Uso',
-      value: product.uso.join(', '),
-    },
+    ...(product.especificacion ? [{ label: 'Especificación', value: product.especificacion }] : []),
+    ...(product.proximamente ? [{ label: 'Disponibilidad', value: 'Próximamente según catálogo' }] : []),
+    ...(product.categoria === 'camara'
+      ? [{ label: 'Categoría', value: 'Cámara de aire para motocicleta' }]
+      : [
+        { label: 'Tipo de vehículo', value: product.tipoVehiculo.join(', ') },
+        { label: 'Uso', value: product.uso.join(', ') },
+      ]),
   ]
 
   return (
@@ -97,13 +105,13 @@ export default function ProductDetail({
           {product.imagenes.length > 0 && product.imagenes[selectedImage] ? (
             <img
               src={product.imagenes[selectedImage]}
-              alt={`${product.marca} ${product.modelo} ${product.posicion}`}
+              alt={`${product.marca} ${product.modelo} ${position}`}
               className="w-full h-full object-contain"
             />
           ) : product.imagen ? (
             <img
               src={product.imagen}
-              alt={`${product.marca} ${product.modelo} ${product.posicion}`}
+              alt={`${product.marca} ${product.modelo} ${position}`}
               className="w-full h-full object-contain"
             />
           ) : (
@@ -115,6 +123,10 @@ export default function ProductDetail({
             />
           )}
         </div>
+
+        {!product.imagen && product.marca === 'Eurogrip' && (
+          <p className="text-center text-zinc-500 text-xs pt-2">Fotografía del modelo pendiente</p>
+        )}
 
         {/* Miniaturas */}
         <div className="flex gap-2 px-4 py-3 overflow-x-auto">
@@ -175,19 +187,28 @@ export default function ProductDetail({
             className={`text-xs font-display font-bold tracking-widest uppercase px-2.5 py-1 rounded border ${
               product.posicion === 'delantera'
                 ? 'text-blue-400 border-blue-400/30 bg-blue-400/10'
-                : 'text-orange-400 border-orange-400/30 bg-orange-400/10'
+                : product.posicion === 'trasera'
+                  ? 'text-orange-400 border-orange-400/30 bg-orange-400/10'
+                  : 'text-zinc-300 border-border bg-surface2'
             }`}
           >
-            {product.posicion}
+            {position}
           </span>
 
         </div>
+
+        {product.proximamente && (
+          <p className="text-amber-400 text-sm font-semibold mb-3">Próximamente según el catálogo. Consulta la fecha de llegada.</p>
+        )}
+        {product.nota && (
+          <p className="text-amber-400 text-xs leading-relaxed mb-4" role="note">{product.nota}</p>
+        )}
 
         {/* Medidas disponibles: se mantienen las referencias originales */}
         <section className="mb-5" aria-label="Medidas disponibles">
           <div className="flex items-center justify-between gap-2 mb-2">
             <h2 className="font-display text-sm font-bold tracking-widest text-zinc-300 uppercase">
-              Medidas disponibles
+              {hasUpcoming ? 'Medidas del catálogo' : 'Medidas disponibles'}
             </h2>
             <span className="text-zinc-500 text-xs">
               {variants.length} {variants.length === 1 ? 'medida' : 'medidas'}
@@ -207,6 +228,7 @@ export default function ProductDetail({
                 }`}
               >
                 {variant.medida}
+                {variant.proximamente && <span className="block text-[10px] text-amber-400">Próximamente</span>}
               </button>
             ))}
           </div>
@@ -227,7 +249,9 @@ export default function ProductDetail({
             className="flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-display font-bold text-sm tracking-widest py-4 rounded-lg transition-colors"
           >
             <MessageCircle size={18} />
-            COMPRAR / CONTACTAR POR WHATSAPP
+            {product.proximamente || product.posicion === 'por-confirmar'
+              ? 'CONSULTAR POR WHATSAPP'
+              : 'COMPRAR / CONTACTAR POR WHATSAPP'}
           </a>
 
           <div className="grid grid-cols-2 gap-3">
@@ -298,7 +322,7 @@ export default function ProductDetail({
                   {spec.label}
                 </span>
 
-                <span className="text-zinc-200 text-sm font-mono capitalize text-right">
+                <span className={`text-zinc-200 text-sm font-mono text-right ${spec.label === 'Especificación' ? '' : 'capitalize'}`}>
                   {spec.value}
                 </span>
 
@@ -323,12 +347,12 @@ export default function ProductDetail({
               </p>
 
               <span className="inline-flex text-xs bg-surface2 text-zinc-300 px-3 py-1.5 rounded border border-border capitalize">
-                {product.posicion}
+                {position}
               </span>
             </div>
 
             {/* Vehicle types */}
-            <div className="mt-4">
+            {product.tipoVehiculo.length > 0 && <div className="mt-4">
               <p className="text-zinc-600 text-[10px] font-display font-bold tracking-widest uppercase mb-2">
                 TIPO DE VEHÍCULO
               </p>
@@ -343,10 +367,10 @@ export default function ProductDetail({
                   </span>
                 ))}
               </div>
-            </div>
+            </div>}
 
             {/* Uses */}
-            <div className="mt-4">
+            {product.uso.length > 0 && <div className="mt-4">
               <p className="text-zinc-600 text-[10px] font-display font-bold tracking-widest uppercase mb-2">
                 USO
               </p>
@@ -361,7 +385,7 @@ export default function ProductDetail({
                   </span>
                 ))}
               </div>
-            </div>
+            </div>}
 
           </div>
         )}
